@@ -1,0 +1,25 @@
+{
+  "name": "proposal-management-frontend",
+  "version": "0.0.1",
+  "description": "前端开发依赖和配置",
+  "main": "src/main/resources/static/app.js",
+  "scripts": {
+    "dev": "live-server src/main/resources/static --port=8081 --proxy=/api:http://localhost:8080/api",
+    "lint": "eslint src/main/resources/static",
+    "format": "prettier --write src/main/resources/static/**/*.{js,json,html,css}"
+  },
+  "keywords": [
+    "vue",
+    "spring-boot",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.40.0",
+    "eslint-config-prettier": "^8.8.0",
+    "eslint-plugin-vue": "^9.14.1",
+    "live-server": "^1.2.2",
+    "prettier": "^2.8.8"
+  }
+}
